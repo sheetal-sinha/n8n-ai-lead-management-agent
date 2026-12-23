@@ -1,6 +1,6 @@
 # 🤖 AI Lead Management & Problem Analysis Agent IN
 
-An intelligent, autonomous end-to-end lead ingestion, issue analysis, priority scoring, Google Sheets database logging, and automated team notification workflow built with **n8n**, **LangChain Agent**, **Google Gemini AI**, and **Gmail**.
+An intelligent and big and efficient, autonomous end-to-end lead ingestion, issue analysis, priority scoring, Google Sheets database logging, and automated team notification workflow built with **n8n**, **LangChain Agent**, **Google Gemini AI**, and **Gmail**.
 
 [![n8n](https://img.shields.io/badge/Automation-n8n_v1.0+-FF6D5A?style=for-the-badge&logo=n8n)](https://n8n.io)
 [![Google Gemini](https://img.shields.io/badge/AI%20Engine-Gemini_3.6_Flash-4285F4?style=for-the-badge&logo=googlegemini)](https://ai.google.dev/)
